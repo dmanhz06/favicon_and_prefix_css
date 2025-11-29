@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="apple-touch-icon" sizes="57x57" href="./ico/apple-icon-57x57.png">
+    <link rel="apple-touch-icon" sizes="60x60" href="./ico/apple-icon-60x60.png">
+    <link rel="apple-touch-icon" sizes="72x72" href="./ico/apple-icon-72x72.png">
+    <link rel="apple-touch-icon" sizes="76x76" href="./ico/apple-icon-76x76.png">
+    <link rel="apple-touch-icon" sizes="114x114" href="./ico/apple-icon-114x114.png">
+    <link rel="apple-touch-icon" sizes="120x120" href="./ico/apple-icon-120x120.png">
+    <link rel="apple-touch-icon" sizes="144x144" href="./ico/apple-icon-144x144.png">
+    <link rel="apple-touch-icon" sizes="152x152" href="./ico/apple-icon-152x152.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="./ico/apple-icon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192"  href="./ico/android-icon-192x192.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./ico/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="96x96" href="./ico/favicon-96x96.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./ico/favicon-16x16.png">
+    <link rel="manifest" href="./ico/manifest.json">
+    <meta name="msapplication-TileColor" content="#ffffff">
+    <meta name="msapplication-TileImage" content="./ico/ms-icon-144x144.png">
+    <meta name="theme-color" content="#ffffff">
+    <link rel="stylesheet" href="style.css">
+    <title>fav_icon_prefix</title>
+</head>
+<body>
+    <h1>test fav_icon và sử dụng prefix hỗ trợ đa trình duyệt </h1>
+    <h2>Các bước để lấy icon:</h2>
+    <ol>
+        <li>truy cập vào trang <a href="https://www.favicon-generator.org/">favicon-generator.org</a></li>
+        <li>sau đó upload ảnh lên r generate r tải file về</li>
+        <li>tải vào thư mục xog extract r đưa vào project</li>
+        <li>copy đoạn code được tạo trong trang web r dán vào tỏng phần head trước phần title</li>
+        <li>bôi đen href="/ rồi ctrl + H rồi thay thế all bằng href="./(tên file ảnh)/</li>
+        <li>còn dòng cuối là content thì nhớ thay lại y chang vậy</li>
+    </ol>
+    <hr>
+    <h2>Các bước để prefix code để hỗ trợ sử dụng đa trình duyệt</h2>
+    <ol>
+        <li>tra xem thuộc tính cần dùng có được hỗ trợ ở đa trình duyệt không bằng cách :
+            <ul>
+                <li>truy cập vào trang <a href="https://caniuse.com/">https://caniuse.com</a></li>
+                <li>say đó nhập thuộc tính xem có được hỗ trợ ở đa trình duyệt hay ko</li>
+                <li>nếu ko được full thì qua sử dụng prefix css </li>
+            </ul>
+        </li>
+        <li>sử dụng trang <a href="https://autoprefixer.github.io/">autoprefixer.github.io</a></li>
+        <li>copy đoạn code sửa rồi dán vào phần css</li>
+    </ol>
+    <hr>
+    <h2>NOTE: user-select : none ở phần css nghĩa là ko cho user copy mà chỉ được xem đoạn văn</h2>
+    <h3>VÍ dụ như sau:</h3>
+    <p>khi ko có user-select : none thì bạn có thể bôi đen đoạn văn này để copy</p>
+    <p id="us-none">khi có user-select : none thì bạn ko thể bôi đen
+</body>
+</html>
